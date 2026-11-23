@@ -1,0 +1,86 @@
+applicant_id,gpa,undergraduate_major,undergraduate_school_tier,degree_applied_for,field,research_experience_count,research_months,publications,internship_count,relevant_internship,gre,university_applied_to,program_name,admission_result,funding_result,year
+APP0001,2.97,Physics,T2 (Top-25),MS,CS,1,11,None,1,Yes,309,Purdue,MS Computer Science,Rejected,N/A (Rejected),2021
+APP0002,3.77,Biomedical Engineering,T3 (Top-50),PhD,ECE,0,0,Workshop/Poster,2,No,308,UCLA,MS Electrical Engineering,Rejected,N/A (Rejected),2023
+APP0003,3.77,Information Systems,T4 (Top-100),MS,HCI,3,33,None,3,Yes,,UCSD,PhD HCI,Accepted,Full Funding,2020
+APP0004,3.83,Physics,T5 (Regional/Other),MS,ECE,3,27,None,2,No,317,Cornell,PhD Electrical Engineering,Accepted,Full Funding,2024
+APP0005,3.12,Mathematics,T3 (Top-50),MS,ECE,4,44,None,1,Yes,297,UCLA,PhD Electrical Engineering,Waitlisted,Partial Funding,2020
+APP0006,3.27,Statistics,T4 (Top-100),MS,HCI,4,40,None,0,N/A,,Ohio State,PhD HCI,Waitlisted,Partial Funding,2023
+APP0007,2.97,Statistics,T5 (Regional/Other),PhD,HCI,2,6,Conference,0,N/A,338,UT Austin,MS Human-Computer Interaction,Rejected,N/A (Rejected),2023
+APP0008,2.81,Mechanical Engineering,T5 (Regional/Other),PhD,Robotics,3,33,Conference,2,No,322,University of Washington,PhD Robotics,Rejected,N/A (Rejected),2022
+APP0009,3.41,Physics,T4 (Top-100),MS,AI/ML,1,8,Workshop/Poster,1,N/A,,UCSD,PhD Machine Learning,Waitlisted,Partial Funding,2020
+APP0010,3.09,Physics,T2 (Top-25),MS,HCI,2,8,None,1,Yes,,Ohio State,MS Human-Computer Interaction,Rejected,N/A (Rejected),2023
+APP0011,3.31,Mechanical Engineering,T5 (Regional/Other),MS,Robotics,1,11,Workshop/Poster,2,N/A,337,Columbia,PhD Robotics,Waitlisted,Partial Funding,2023
+APP0012,2.83,Statistics,T1 (Top-10),MS,ECE,2,24,None,0,N/A,,Georgia Tech,MS Electrical Engineering,Rejected,N/A (Rejected),2022
+APP0013,3.06,Physics,T4 (Top-100),MS,ECE,1,12,Submitted,1,No,,Cornell,MS Electrical Engineering,Rejected,N/A (Rejected),2023
+APP0014,3.67,Data Science,T3 (Top-50),PhD,Bioinformatics,2,8,None,2,Yes,307,Ohio State,PhD Bioinformatics,Rejected,N/A (Rejected),2023
+APP0015,3.91,Biomedical Engineering,T2 (Top-25),MS,Robotics,2,22,None,2,N/A,,Carnegie Mellon,MS Robotics,Accepted,Partial Funding,2023
+APP0016,3.0,Data Science,T5 (Regional/Other),PhD,ECE,0,0,None,3,No,339,Ohio State,PhD Electrical Engineering,Rejected,N/A (Rejected),2021
+APP0017,3.45,Computer Science,T3 (Top-50),PhD,ECE,3,9,None,1,N/A,327,Carnegie Mellon,MS Electrical Engineering,Rejected,N/A (Rejected),2024
+APP0018,3.87,Data Science,T2 (Top-25),MS,ECE,1,12,None,0,N/A,,ASU,PhD Electrical Engineering,Waitlisted,Partial Funding,2021
+APP0019,3.61,Physics,T3 (Top-50),PhD,ECE,1,8,Conference,3,Yes,331,UC Berkeley,MS Electrical Engineering,Accepted,Full Funding,2024
+APP0020,3.86,Information Systems,T5 (Regional/Other),PhD,Data Science,2,10,Submitted,1,No,,Purdue,MS Data Science,Waitlisted,Partial Funding,2022
+APP0021,2.93,Physics,T2 (Top-25),MS,Data Science,2,14,None,1,No,335,UIUC,PhD Statistics,Waitlisted,Partial Funding,2022
+APP0022,2.85,Data Science,T4 (Top-100),MS,AI/ML,1,5,Submitted,1,N/A,340,UT Austin,MS Machine Learning,Rejected,N/A (Rejected),2020
+APP0023,3.24,Mechanical Engineering,T1 (Top-10),MS,Data Science,2,18,None,1,Yes,,Cornell,PhD Statistics,Waitlisted,Partial Funding,2020
+APP0024,3.91,Computer Engineering,T4 (Top-100),PhD,Bioinformatics,1,5,Journal,2,No,316,UT Austin,MS Bioinformatics,Accepted,Full Funding,2020
+APP0025,3.78,Biomedical Engineering,T2 (Top-25),PhD,CS,2,14,Conference,2,Yes,307,Princeton,PhD Computer Science,Accepted,Full Funding,2022
+APP0026,2.83,Mechanical Engineering,T3 (Top-50),PhD,Bioinformatics,3,21,None,3,No,333,UT Austin,PhD Bioinformatics,Rejected,N/A (Rejected),2023
+APP0027,2.85,Computer Engineering,T2 (Top-25),MS,Bioinformatics,2,22,Journal,1,N/A,,Cornell,PhD Bioinformatics,Accepted,Full Funding,2022
+APP0028,3.6,Physics,T3 (Top-50),PhD,AI/ML,1,7,Submitted,0,N/A,,Princeton,MS Machine Learning,Rejected,N/A (Rejected),2024
+APP0029,3.16,Mechanical Engineering,T4 (Top-100),PhD,Bioinformatics,1,12,Submitted,1,No,308,Purdue,PhD Bioinformatics,Rejected,N/A (Rejected),2020
+APP0030,3.7,Electrical Engineering,T4 (Top-100),PhD,HCI,2,12,Conference,0,N/A,325,UCSD,MS Human-Computer Interaction,Accepted,Partial Funding,2024
+APP0031,2.98,Biomedical Engineering,T3 (Top-50),MS,Bioinformatics,2,8,Conference,1,N/A,298,Ohio State,MS Bioinformatics,Rejected,N/A (Rejected),2023
+APP0032,3.51,Mechanical Engineering,T5 (Regional/Other),MS,NLP,4,40,Workshop/Poster,2,N/A,330,USC,MS Computational Linguistics,Accepted,Partial Funding,2022
+APP0033,3.09,Mechanical Engineering,T3 (Top-50),MS,Robotics,2,14,None,1,N/A,304,Georgia Tech,PhD Robotics,Rejected,N/A (Rejected),2021
+APP0034,3.36,Data Science,T3 (Top-50),MS,Bioinformatics,0,0,Workshop/Poster,1,N/A,,MIT,PhD Bioinformatics,Waitlisted,Partial Funding,2020
+APP0035,3.94,Data Science,T5 (Regional/Other),PhD,Robotics,2,22,Conference,2,No,322,NYU,MS Robotics,Accepted,Partial Funding,2023
+APP0036,3.44,Mathematics,T5 (Regional/Other),MS,NLP,4,48,Workshop/Poster,0,N/A,,Caltech,PhD NLP,Waitlisted,Partial Funding,2020
+APP0037,3.19,Information Systems,T2 (Top-25),PhD,Bioinformatics,3,27,None,3,No,300,NYU,MS Bioinformatics,Waitlisted,Partial Funding,2020
+APP0038,3.58,Electrical Engineering,T4 (Top-100),PhD,ECE,3,18,None,0,N/A,303,NYU,MS Electrical Engineering,Rejected,N/A (Rejected),2021
+APP0039,3.53,Information Systems,T2 (Top-25),PhD,Robotics,3,12,Conference,0,N/A,332,MIT,PhD Robotics,Accepted,Partial Funding,2023
+APP0040,3.55,Computer Engineering,T4 (Top-100),MS,AI/ML,1,7,Conference,2,Yes,,ASU,MS Artificial Intelligence,Accepted,Partial Funding,2022
+APP0041,3.79,Computer Science,T4 (Top-100),MS,HCI,1,8,Submitted,2,N/A,306,Purdue,PhD HCI,Waitlisted,Partial Funding,2024
+APP0042,3.51,Data Science,T4 (Top-100),PhD,NLP,1,6,Workshop/Poster,0,N/A,,Georgia Tech,PhD NLP,Rejected,N/A (Rejected),2024
+APP0043,3.19,Computer Science,T3 (Top-50),PhD,HCI,2,16,Conference,1,N/A,,UIUC,MS Human-Computer Interaction,Waitlisted,Partial Funding,2021
+APP0044,3.71,Data Science,T3 (Top-50),MS,ECE,2,20,Submitted,0,N/A,320,Georgia Tech,PhD Electrical Engineering,Accepted,Partial Funding,2023
+APP0045,3.64,Mechanical Engineering,T3 (Top-50),PhD,Bioinformatics,1,7,None,2,No,329,University of Washington,MS Bioinformatics,Rejected,N/A (Rejected),2023
+APP0046,3.16,Electrical Engineering,T4 (Top-100),PhD,Robotics,2,14,None,1,No,298,Ohio State,PhD Robotics,Rejected,N/A (Rejected),2023
+APP0047,3.37,Computer Engineering,T2 (Top-25),MS,CS,1,3,None,2,Yes,,Princeton,PhD Computer Science,Rejected,N/A (Rejected),2024
+APP0048,3.94,Mathematics,T4 (Top-100),MS,Data Science,0,0,None,1,No,,UCSD,MS Data Science,Waitlisted,Partial Funding,2023
+APP0049,3.99,Physics,T5 (Regional/Other),PhD,NLP,1,12,None,3,Yes,,Cornell,MS Computational Linguistics,Rejected,N/A (Rejected),2020
+APP0050,2.99,Mathematics,T3 (Top-50),MS,ECE,2,24,Submitted,0,N/A,313,USC,MS Electrical Engineering,Rejected,N/A (Rejected),2022
+APP0051,3.58,Electrical Engineering,T3 (Top-50),MS,Bioinformatics,4,20,None,0,N/A,331,University of Michigan,PhD Bioinformatics,Accepted,Partial Funding,2022
+APP0052,3.33,Mechanical Engineering,T3 (Top-50),PhD,Robotics,2,18,Conference,2,Yes,338,ASU,MS Robotics,Accepted,Full Funding,2021
+APP0053,3.5,Physics,T2 (Top-25),PhD,NLP,2,20,Journal,1,No,337,UC Berkeley,MS Computational Linguistics,Accepted,Partial Funding,2023
+APP0054,2.91,Mechanical Engineering,T1 (Top-10),PhD,Bioinformatics,1,4,Journal,1,N/A,,MIT,PhD Bioinformatics,Waitlisted,Partial Funding,2020
+APP0055,3.55,Computer Engineering,T4 (Top-100),MS,HCI,3,18,None,0,N/A,339,NYU,MS Human-Computer Interaction,Waitlisted,Partial Funding,2024
+APP0056,3.46,Physics,T3 (Top-50),MS,Data Science,0,0,Journal,3,No,,Caltech,MS Statistics,Accepted,Partial Funding,2023
+APP0057,2.97,Statistics,T3 (Top-50),PhD,NLP,1,12,Submitted,2,Yes,321,UCLA,PhD NLP,Rejected,N/A (Rejected),2022
+APP0058,3.38,Mathematics,T3 (Top-50),PhD,NLP,1,11,None,3,Yes,,Georgia Tech,PhD NLP,Rejected,N/A (Rejected),2023
+APP0059,3.77,Biomedical Engineering,T4 (Top-100),MS,HCI,2,10,Submitted,0,N/A,332,UCLA,MS Human-Computer Interaction,Accepted,Full Funding,2024
+APP0060,3.59,Mathematics,T3 (Top-50),PhD,CS,1,10,Workshop/Poster,1,N/A,,Carnegie Mellon,PhD Computer Science,Waitlisted,Partial Funding,2023
+APP0061,2.88,Mechanical Engineering,T1 (Top-10),PhD,NLP,2,14,Journal,2,No,,UC Berkeley,PhD NLP,Waitlisted,Partial Funding,2022
+APP0062,3.15,Information Systems,T4 (Top-100),MS,CS,2,10,None,1,N/A,,University of Washington,MS Computer Science,Rejected,N/A (Rejected),2024
+APP0063,2.97,Biomedical Engineering,T5 (Regional/Other),PhD,ECE,2,14,Submitted,2,No,,Ohio State,MS Electrical Engineering,Rejected,N/A (Rejected),2023
+APP0064,3.35,Data Science,T4 (Top-100),PhD,Robotics,1,9,Conference,0,N/A,317,ASU,PhD Robotics,Rejected,N/A (Rejected),2020
+APP0065,3.62,Computer Science,T3 (Top-50),PhD,Robotics,3,9,Journal,2,No,,Georgia Tech,PhD Robotics,Accepted,Full Funding,2024
+APP0066,3.58,Electrical Engineering,T5 (Regional/Other),PhD,Data Science,1,10,None,1,Yes,313,UCLA,PhD Statistics,Rejected,N/A (Rejected),2021
+APP0067,3.24,Mechanical Engineering,T5 (Regional/Other),MS,Data Science,2,14,Conference,1,No,,University of Michigan,PhD Statistics,Waitlisted,Partial Funding,2020
+APP0068,3.07,Mathematics,T4 (Top-100),PhD,AI/ML,2,18,Journal,2,No,320,MIT,PhD Machine Learning,Accepted,Full Funding,2023
+APP0069,3.57,Computer Engineering,T3 (Top-50),PhD,Robotics,2,12,Submitted,2,N/A,334,Georgia Tech,MS Robotics,Accepted,Partial Funding,2022
+APP0070,2.84,Mathematics,T1 (Top-10),PhD,AI/ML,4,16,None,2,Yes,318,Ohio State,PhD Machine Learning,Waitlisted,Partial Funding,2021
+APP0071,3.93,Biomedical Engineering,T4 (Top-100),PhD,AI/ML,1,8,None,1,Yes,,UC Berkeley,MS Machine Learning,Rejected,N/A (Rejected),2024
+APP0072,3.96,Data Science,T2 (Top-25),PhD,CS,4,40,None,1,N/A,,MIT,MS Computer Science,Accepted,Full Funding,2021
+APP0073,3.06,Mechanical Engineering,T2 (Top-25),MS,AI/ML,3,24,Conference,2,N/A,304,Caltech,MS Machine Learning,Accepted,Full Funding,2020
+APP0074,3.75,Computer Science,T3 (Top-50),MS,Data Science,2,6,None,0,N/A,,Purdue,MS Data Science,Rejected,N/A (Rejected),2023
+APP0075,3.34,Mechanical Engineering,T3 (Top-50),PhD,HCI,1,12,None,2,N/A,324,MIT,MS Human-Computer Interaction,Rejected,N/A (Rejected),2023
+APP0076,3.33,Biomedical Engineering,T4 (Top-100),PhD,AI/ML,3,24,Workshop/Poster,0,N/A,335,ASU,MS Machine Learning,Waitlisted,Partial Funding,2023
+APP0077,2.92,Mechanical Engineering,T4 (Top-100),PhD,NLP,3,33,Conference,1,No,,UT Austin,PhD NLP,Waitlisted,Partial Funding,2023
+APP0078,3.6,Information Systems,T3 (Top-50),PhD,AI/ML,2,10,Workshop/Poster,1,Yes,,Carnegie Mellon,PhD Machine Learning,Rejected,N/A (Rejected),2022
+APP0079,3.47,Computer Engineering,T5 (Regional/Other),MS,CS,2,18,Submitted,2,No,,Stanford,PhD Computer Science,Waitlisted,Partial Funding,2022
+APP0080,2.99,Computer Engineering,T3 (Top-50),PhD,AI/ML,2,8,Submitted,1,Yes,,ASU,MS Artificial Intelligence,Rejected,N/A (Rejected),2024
+APP0081,3.64,Computer Science,T2 (Top-25),MS,Robotics,1,8,None,0,N/A,337,Princeton,MS Robotics,Waitlisted,Partial Funding,2020
+APP0082,3.21,Data Science,T3 (Top-50),MS,ECE,2,16,Conference,1,Yes,,Caltech,MS Electrical Engineering,Accepted,Full Funding,2020
+APP0083,3.33,Data Science,T3 (Top-50),PhD,NLP,1,11,None,1,No,,ASU,PhD NLP,Rejected,N/A (Rejected),2022
+APP0084,2.87,Data Science,T5 (Regional/Other),MS,ECE,1,6,Workshop/Poster,2,No,295,NYU,PhD Electrical Engineering,Rejected,N/A (Rejected),2021
+APP0085,3.6,Mechanical Engineering,T3 (Top-50),PhD,ECE,2,18,Conference,0,N/A,299,UCLA,PhD Electrical Engineering,Accepted,Partial Funding,2023
